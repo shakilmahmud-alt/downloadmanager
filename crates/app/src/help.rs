@@ -45,7 +45,7 @@ pub const CHECK_AFTER_START: std::time::Duration = std::time::Duration::from_sec
 
 /// The official website: the home page and the user guide, docs/*.md made into pages by
 /// tools/website/build.py. GitHub (REPO) keeps what is GitHub's: issues, releases, the source.
-pub const SITE: &str = "https://misterdownloadmanager.com";
+pub const SITE: &str = "https://shakilmahmud.vercel.app/dmbyshakil";
 
 /// The website's languages besides English, its folders (`/de/help/`): tools/website/sitei18n.py's
 /// LANGS, which a test keeps this list equal to. English is at the root.
@@ -58,13 +58,9 @@ const SITE_LANGS: &[&str] = &[
 /// `es-mx`…): the language itself, else its base language (`es-mx` reads `/es/`, `fr-ca`
 /// `/fr/`), else none, English. `zh-hant` stays English: the site has Simplified Chinese only.
 fn site_lang(code: &str) -> Option<&'static str> {
-    let code = code.to_ascii_lowercase();
-    let base = code.split(['-', '_']).next().unwrap_or_default();
-    SITE_LANGS
-        .iter()
-        .find(|l| **l == code)
-        .or_else(|| SITE_LANGS.iter().find(|l| **l == base))
-        .copied()
+    // The site at SITE is in English only.
+    let _ = (code, SITE_LANGS);
+    None
 }
 
 /// The website's address of a user guide page in the language `lang` (an interface language
@@ -1027,10 +1023,10 @@ impl About {
                 let p = ui.painter().clone();
                 let ink = winui::TEXT();
                 egui::Image::from_bytes(
-                    "bytes://mdm-48.png",
-                    include_bytes!("../assets/icons/app/mdm-48.png"),
+                    "bytes://about-photo.png",
+                    include_bytes!("../assets/about-photo.png"),
                 )
-                .paint_at(ui, winui::r(o, 16.0, 16.0, 48.0, 48.0));
+                .paint_at(ui, winui::r(o, 14.0, 16.0, 56.0, 74.0));
                 winui::text(
                     &p,
                     o.x + 80.0,
@@ -1129,22 +1125,6 @@ impl About {
                 if winui::link(ui, &p, email.0, email.1, "Email", "email") {
                     crate::launch::open("mailto:msmraqeeb@gmail.com");
                 }
-                y += 22.0;
-                if winui::link(ui, &p, o.x + 80.0, y, "Source code", "source") {
-                    crate::launch::open(REPO);
-                }
-                if winui::link(ui, &p, o.x + 190.0, y, "Licenses and credits", "credits") {
-                    crate::launch::open(format!("{REPO}/blob/main/ATTRIBUTION.md"));
-                }
-                // GPL: the original author's credit and the note that this is a modified version.
-                y += 22.0;
-                winui::text(
-                    &p,
-                    o.x + 80.0,
-                    y + 7.0,
-                    "Based on Mister Download Manager by Ahmed Nefzaoui. Modified 2026.",
-                    winui::MUTED(),
-                );
                 // The last row ends above OK (at 204 when it fits as planned).
                 crate::dialogs::grow_px(ui.ctx(), "about", y + 12.0 - (o.y + 194.0));
                 let ok_at = if crate::app::phone::active(ui.ctx()) {
@@ -1363,7 +1343,7 @@ impl TellFriend {
             crate::i18n::t(
                 "I download with Download Manager by Shakil Mahmud: fast, free, and it looks like the download manager you already know. {link}",
             ),
-            &[("link", SITE)],
+            &[("link", &format!("{SITE}/"))],
         )
     }
 

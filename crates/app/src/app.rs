@@ -572,8 +572,6 @@ enum Cmd {
     /// Downloads → Statistics..., Help → Statistics... (#2434).
     Statistics,
     TellFriend,
-    /// Help → Support MDM: the creator's GitHub Sponsors page in the browser.
-    Support,
     Exit,
     Stop,
     Remove,
@@ -14262,7 +14260,6 @@ impl App {
                 ));
             }
             Cmd::About => self.about = Some(crate::help::About),
-            Cmd::Support => crate::help::support(),
             // The phone: Android's share sheet with the message.
             #[cfg(target_os = "android")]
             Cmd::TellFriend if phone::active(ctx) => {
@@ -15754,7 +15751,6 @@ impl App {
                 I("&About Download Manager by Shakil Mahmud", Cmd::About, true, false),
                 I("Tell a &friend", Cmd::TellFriend, true, false),
                 // MDM's, not IDM's: the creator's GitHub Sponsors page, asked for only.
-                I("Support &MDM", Cmd::Support, true, false),
             ],
         };
         // View → Theme (MDM's, #45), after Always dark; then Draw with (#89, #206), where wgpu is

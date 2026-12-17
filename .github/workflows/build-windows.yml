@@ -1,6 +1,8 @@
 name: Build Windows app
 on:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   windows:
     runs-on: windows-latest
@@ -14,3 +16,13 @@ jobs:
         with:
           name: windows-build
           path: target/dist/*
+      - name: Publish to Releases
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $d = "target/dist"
+          Copy-Item (Get-ChildItem "$d/*-setup.exe")[0] "$d/DownloadManagerByShakilMahmud-setup.exe"
+          Copy-Item (Get-ChildItem "$d/*-portable.zip")[0] "$d/DownloadManagerByShakilMahmud-portable.zip"
+          Copy-Item (Get-ChildItem "$d/*-x64.zip")[0] "$d/DownloadManagerByShakilMahmud-x64.zip"
+          gh release create "build-${{ github.run_number }}" (Get-ChildItem $d -File).FullName --target "${{ github.sha }}" --title "Download Manager by Shakil Mahmud (build ${{ github.run_number }})" --notes "Windows build." --latest
