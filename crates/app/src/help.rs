@@ -12,15 +12,15 @@ use crate::dialogs::{Outcome, window};
 use crate::winui::{self, ButtonKind, r};
 
 /// The repository: problem reports, releases, source, licences.
-pub const REPO: &str = "https://github.com/shakilmahmud-alt/misterdownloadmanager";
+pub const REPO: &str = "https://github.com/shakilmahmud-alt/downloadmanager";
 /// The creator's GitHub Sponsors page: Help → Support MDM, About's last line. The website, the
 /// extension's popup and the repository's Sponsor button (.github/FUNDING.yml) point there too.
 pub const SPONSORS: &str = "https://github.com/sponsors/anefzaoui";
 pub(crate) const LATEST: &str =
-    "https://api.github.com/repos/shakilmahmud-alt/misterdownloadmanager/releases/latest";
+    "https://api.github.com/repos/shakilmahmud-alt/downloadmanager/releases/latest";
 /// The repository on GitHub (`owner/name`): its release pages when GitHub's API refuses for its
 /// rate limit (#1337).
-const REPO_PATH: &str = "shakilmahmud-alt/misterdownloadmanager";
+const REPO_PATH: &str = "shakilmahmud-alt/downloadmanager";
 /// The running version (`0.6.0-pre.1` between releases, `0.6.0` for one): mdm-version, from
 /// Cargo.toml's one line.
 pub const VERSION: &str = mdm_version::VERSION;
