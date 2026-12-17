@@ -86,11 +86,11 @@ OutputDir={#Root}\target\dist
 ; x64's keeps the name it had before there were others: MDM's Update now looks for it by name.
 ; Windows 7's names "win7" and its processor (crates/tools/src/update.rs Install::assets_of).
 #ifdef Win7
-OutputBaseFilename=MisterDownloadManager-{#AppVersion}-setup-win7-{#Arch}
+OutputBaseFilename=DownloadManagerByShakilMahmud-{#AppVersion}-setup-win7-{#Arch}
 #elif Arch == "x64"
-OutputBaseFilename=MisterDownloadManager-{#AppVersion}-setup
+OutputBaseFilename=DownloadManagerByShakilMahmud-{#AppVersion}-setup
 #else
-OutputBaseFilename=MisterDownloadManager-{#AppVersion}-setup-{#Arch}
+OutputBaseFilename=DownloadManagerByShakilMahmud-{#AppVersion}-setup-{#Arch}
 #endif
 ; A 64 MB dictionary (#25): an 8 MB one (lzma2/max) only finds what repeats close by in the
 ; solid archive. A few MB smaller; building needs about 750 MB of memory, installing 64 MB.
@@ -153,9 +153,9 @@ lang_en.NeedHelp=Open &help
 #if Arch == "x86"
 [Messages]
   #ifdef Win7
-lang_en.WindowsVersionNotSupported=This is the setup for 32-bit Windows 7, and this computer runs 64-bit Windows. Download MisterDownloadManager-{#AppVersion}-setup-win7-x64.exe instead (or MisterDownloadManager-{#AppVersion}-setup.exe on Windows 10 or 11).
+lang_en.WindowsVersionNotSupported=This is the setup for 32-bit Windows 7, and this computer runs 64-bit Windows. Download DownloadManagerByShakilMahmud-{#AppVersion}-setup-win7-x64.exe instead (or DownloadManagerByShakilMahmud-{#AppVersion}-setup.exe on Windows 10 or 11).
   #else
-lang_en.WindowsVersionNotSupported=This is the setup for 32-bit Windows, and this computer runs 64-bit Windows. Download MisterDownloadManager-{#AppVersion}-setup.exe instead (or MisterDownloadManager-{#AppVersion}-setup-arm64.exe on a Windows on ARM PC).
+lang_en.WindowsVersionNotSupported=This is the setup for 32-bit Windows, and this computer runs 64-bit Windows. Download DownloadManagerByShakilMahmud-{#AppVersion}-setup.exe instead (or DownloadManagerByShakilMahmud-{#AppVersion}-setup-arm64.exe on a Windows on ARM PC).
   #endif
 #endif
 

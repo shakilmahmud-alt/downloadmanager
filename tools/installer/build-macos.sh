@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Builds the macOS release into target/dist/ (built and tested by CI, not yet on a real Mac):
-#   MisterDownloadManager-<version>-macos-arm64.dmg   Apple Silicon
-#   MisterDownloadManager-<version>-macos-x86_64.dmg  Intel
+#   DownloadManagerByShakilMahmud-<version>-macos-arm64.dmg   Apple Silicon
+#   DownloadManagerByShakilMahmud-<version>-macos-x86_64.dmg  Intel
 # (up to 0.5.2 named "-experimental"; Update now looks for both names, crates/tools/src/update.rs)
 # One app per processor, each half the size of a universal one (#25), ad-hoc signed: without an
 # Apple Developer ID, macOS asks before the first start (right-click the app -> Open).
@@ -60,7 +60,7 @@ dmgs=()
 for pair in "${targets[@]}"; do
   t="${pair%%:*}"
   arch="${pair##*:}"
-  name="MisterDownloadManager-$version-macos-$arch"
+  name="DownloadManagerByShakilMahmud-$version-macos-$arch"
   app="$stage/$arch/dmg/Download Manager by Shakil Mahmud.app"
   mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
 
