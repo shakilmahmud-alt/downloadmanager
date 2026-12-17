@@ -128,11 +128,11 @@ cat > "$deb/DEBIAN/control" <<EOF
 Package: misterdownloadmanager
 Version: $version_deb
 Architecture: $deb_arch
-Maintainer: Download Manager by Shakil Mahmud <https://github.com/anefzaoui/misterdownloadmanager>
+Maintainer: Shakil Mahmud <https://github.com/shakilmahmud-alt/downloadmanager>
 Depends: libc6 (>= $glibc), libgtk-3-0, libgl1, libegl1, libxkbcommon0, libxkbcommon-x11-0, ca-certificates
 Section: net
 Priority: optional
-Homepage: https://github.com/anefzaoui/misterdownloadmanager
+Homepage: https://github.com/shakilmahmud-alt/downloadmanager
 Description: Download manager
  Speeds up downloads with several connections at once, resumes them, catches them from the
  browser, and downloads videos and torrents.
@@ -148,7 +148,7 @@ Version: $version_rpm
 Release: 1
 Summary: Download manager
 License: GPL-3.0-or-later
-URL: https://github.com/anefzaoui/misterdownloadmanager
+URL: https://github.com/shakilmahmud-alt/downloadmanager
 Requires: glibc >= $glibc, gtk3, mesa-libGL, mesa-libEGL, libxkbcommon, libxkbcommon-x11, ca-certificates
 AutoReqProv: no
 
@@ -206,7 +206,7 @@ chmod +x "$tool"
 # Update information (#24): AppImageLauncher, Gear Lever and AppImageUpdate read it from the
 # AppImage, find the latest release's .zsync and download only the parts that changed. MDM's own
 # Update now doesn't need it. The pattern also matches the names up to 0.2.4, with "-experimental".
-update="gh-releases-zsync|anefzaoui|misterdownloadmanager|latest|DownloadManagerByShakilMahmud-*-linux-$arch*.AppImage.zsync"
+update="gh-releases-zsync|shakilmahmud-alt|downloadmanager|latest|DownloadManagerByShakilMahmud-*-linux-$arch*.AppImage.zsync"
 # No FUSE on CI runners: the tool runs from its own extracted copy.
 # zstd at its strongest level (#25; unpacking is as fast): the tool's 128K blocks stay, as 1M
 # blocks make the AppImage start slower (AppImage/appimagetool#64).

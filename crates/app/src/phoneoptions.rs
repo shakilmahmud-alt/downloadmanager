@@ -1655,13 +1655,13 @@ impl App {
         let (head, _) = ui.allocate_exact_size(egui::vec2(w, head_h), egui::Sense::hover());
         let icon = kit::from_start(
             kit::start_x(head, kit::dp::MARGIN),
-            head.center().y - 24.0,
+            head.center().y - 32.0,
             48.0,
-            48.0,
+            64.0,
         );
         egui::Image::from_bytes(
-            "bytes://mdm-48.png",
-            include_bytes!("../assets/icons/app/mdm-48.png"),
+            "bytes://about-photo.png",
+            include_bytes!("../assets/about-photo.png"),
         )
         .paint_at(ui, icon);
         let tx = kit::start_x(head, kit::dp::MARGIN + 64.0);
@@ -1687,25 +1687,6 @@ impl App {
             ),
             false,
         );
-        // Who makes it: "{author} and {contributors}", both links.
-        let template = crate::i18n::t("{author} and {contributors}");
-        let contributors = crate::i18n::t(crate::i18n::mark("contributors"));
-        let parts: Vec<(&str, bool)> =
-            crate::help::template_parts(template, &["author", "contributors"])
-                .into_iter()
-                .map(|(s, tag)| match (tag, s) {
-                    (true, "author") => (crate::help::AUTHOR.0, true),
-                    (true, _) => (contributors, true),
-                    (false, s) => (s, false),
-                })
-                .collect();
-        if let Some(k) = linked_line(ui, egui::Id::unique("phone-about-credit"), &parts) {
-            if parts[k].0 == crate::help::AUTHOR.0 {
-                crate::launch::open(crate::help::AUTHOR.1);
-            } else {
-                crate::launch::open(crate::help::contributors_page(crate::i18n::code()));
-            }
-        }
         kit::divider(ui, 0.0);
         let id = |k: &str| egui::Id::unique(("phone-about-row", k));
         // Updates: checked here (the full edition); Google Play's edition says where they come
@@ -1735,17 +1716,13 @@ impl App {
         if kit::row(ui, id("home"), &r).clicked() {
             crate::help::open_page("");
         }
-        let r = Row::new(crate::i18n::t("Source code")).icon(Ico::Link);
-        if kit::row(ui, id("source"), &r).clicked() {
-            crate::launch::open(crate::help::REPO);
+        let r = Row::new("Facebook").icon(Ico::Link);
+        if kit::row(ui, id("facebook"), &r).clicked() {
+            crate::launch::open("https://facebook.com/shakilmahmud.rj/");
         }
-        let r = Row::new(crate::i18n::t("Licenses and credits")).icon(Ico::File);
-        if kit::row(ui, id("credits"), &r).clicked() {
-            crate::launch::open(format!("{}/blob/main/ATTRIBUTION.md", crate::help::REPO));
-        }
-        let r = Row::new(crate::i18n::t("Privacy policy")).icon(Ico::Shield);
-        if kit::row(ui, id("privacy"), &r).clicked() {
-            crate::help::open_privacy();
+        let r = Row::new("Email").icon(Ico::Link);
+        if kit::row(ui, id("email"), &r).clicked() {
+            crate::launch::open("mailto:msmraqeeb@gmail.com");
         }
         let r = Row::new(crate::i18n::t("Report a problem")).icon(Ico::Error);
         if kit::row(ui, id("report"), &r).clicked() {

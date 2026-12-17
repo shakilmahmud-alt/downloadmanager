@@ -90,7 +90,7 @@ for pair in "${targets[@]}"; do
 <dict>
   <key>CFBundleName</key><string>Download Manager by Shakil Mahmud</string>
   <key>CFBundleDisplayName</key><string>Download Manager by Shakil Mahmud</string>
-  <key>CFBundleIdentifier</key><string>io.github.anefzaoui.misterdownloadmanager</string>
+  <key>CFBundleIdentifier</key><string>com.shakilmahmud.downloadmanager</string>
   <key>CFBundleVersion</key><string>$version_apple</string>
   <key>CFBundleShortVersionString</key><string>$version_base</string>
   <key>CFBundlePackageType</key><string>APPL</string>
