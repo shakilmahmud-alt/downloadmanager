@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Icelandic: tools/installer/languages.py
+﻿; Download Manager by Shakil Mahmud's installer in Icelandic: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Ræsing:
 AutoStartProgram=Ræsa %1 sjálfkrafa
 AddonHostProgramNotFound=%1 fannst ekki í möppunni sem þú valdir.%n%nViltu samt halda áfram?
 TaskBrowser=Setja upp samþættingu við &vafra (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Opna .&torrent skrár og segultengla með Mister Download Manager
-TaskStartup=Ræsa Mister Download Manager þegar &Windows ræsir
+TaskTorrents=Opna .&torrent skrár og segultengla með Download Manager by Shakil Mahmud
+TaskStartup=Ræsa Download Manager by Shakil Mahmud þegar &Windows ræsir
 TaskGroupOther=Annað:
-Launch=Ræsa Mister Download Manager
+Launch=Ræsa Download Manager by Shakil Mahmud
 KeepData=Eyða líka niðurhalslistanum þínum og stillingum?%n%nNiðurhalaðar skrár þínar verða ekki snertar hvort sem er.
 NeedRuntimeTitle=Íhlut frá Microsoft vantar
-NeedRuntime=Mister Download Manager þarfnast Microsoft Visual C++ Redistributable, sem er ókeypis hluti af Windows sem vantar á þessa tölvu eða er skemmdur.%n%nUppsetningarforritið getur sótt hann frá Microsoft og sett hann upp núna. Windows biður fyrst um leyfi.
+NeedRuntime=Download Manager by Shakil Mahmud þarfnast Microsoft Visual C++ Redistributable, sem er ókeypis hluti af Windows sem vantar á þessa tölvu eða er skemmdur.%n%nUppsetningarforritið getur sótt hann frá Microsoft og sett hann upp núna. Windows biður fyrst um leyfi.
 NeedStillMissing=Hann vantar enn.
 NeedDownload=&Sækja og setja upp
 NeedContinue=&Halda samt áfram
@@ -319,5 +319,5 @@ NeedDownloadFailed=Niðurhalið tókst ekki:%n%n%1
 NeedNotFromMicrosoft=Uppsetningarforritið gat ekki staðfest að sótta skráin kæmi frá Microsoft og keyrði hana því ekki.
 NeedInstallFailed=Uppsetning á íhlutnum frá Microsoft kláraðist ekki (kóði %1).
 NeedRendererTitle=Skjástýringuna gæti vantað eða hún er of gömul
-NeedRenderer=Mister Download Manager fann enga leið til að teikna glugga sína með Direct3D 12 á þessari tölvu. Forritið reynir að nota OpenGL við ræsingu, en hugsanlegt er að glugginn opnist ekki.%n%nUppfærðu skjástýringuna í gegnum Windows Update eða frá framleiðanda tölvunnar eða skjákortsins (Intel, AMD eða NVIDIA). Ekkert þarf að sækja fyrir Mister Download Manager sjálft.
+NeedRenderer=Download Manager by Shakil Mahmud fann enga leið til að teikna glugga sína með Direct3D 12 á þessari tölvu. Forritið reynir að nota OpenGL við ræsingu, en hugsanlegt er að glugginn opnist ekki.%n%nUppfærðu skjástýringuna í gegnum Windows Update eða frá framleiðanda tölvunnar eða skjákortsins (Intel, AMD eða NVIDIA). Ekkert þarf að sækja fyrir Download Manager by Shakil Mahmud sjálft.
 NeedHelp=Opna &hjálp

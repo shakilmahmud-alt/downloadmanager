@@ -21,7 +21,7 @@ use crate::protocol::Kind;
 use crate::report::{Made, trimmed_function};
 
 /// Where reports go. `MDM_CRASH_RELAY_URL` overrides it (tests: a relay on 127.0.0.1).
-pub const RELAY_URL: &str = "https://crash.misterdownloadmanager.com/v1/report";
+pub const RELAY_URL: &str = "https://crash.invalid/v1/report";
 
 pub fn relay_url() -> String {
     std::env::var("MDM_CRASH_RELAY_URL")

@@ -1,4 +1,4 @@
-//! Mister Download Manager download engine. See notes/ENGINE.md.
+//! Download Manager by Shakil Mahmud download engine. See notes/ENGINE.md.
 
 pub mod agent;
 pub mod browserlike;

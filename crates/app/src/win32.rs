@@ -1,4 +1,4 @@
-//! The only Windows FFI in Mister Download Manager (D-008): IDM's dialog frame for our dialog windows, and the
+//! The only Windows FFI in Download Manager by Shakil Mahmud (D-008): IDM's dialog frame for our dialog windows, and the
 //! shell's own small file-type icons (the ones Explorer and IDM show — Windows' artwork, not IDM's),
 //! and the drop target's OLE `IDropTarget` (`ole`).
 #![allow(unsafe_code)]
@@ -8387,7 +8387,7 @@ fn runs_program(command: &str, exe: &str) -> bool {
 mod torrent_handler_tests {
     #[test]
     fn an_open_command_names_its_program() {
-        let exe = r"C:\Program Files\Mister Download Manager\misterdownloadmanager.exe";
+        let exe = r"C:\Program Files\Download Manager by Shakil Mahmud\misterdownloadmanager.exe";
         let ours = r#""c:\program files\mister download manager\MisterDownloadManager.exe" "%1""#;
         assert!(super::runs_program(ours, exe));
         let other = r#""C:\Program Files\qBittorrent\qbittorrent.exe" "%1""#;
@@ -8725,7 +8725,7 @@ pub fn play_sound(file: &str) {
 /// the same as its Capabilities' ApplicationName (Microsoft: "ApplicationName must always match
 /// the name that is registered under RegisteredApplications"). tools/installer/mdm.iss writes
 /// the same.
-pub const REGISTERED_NAME: &str = "Mister Download Manager";
+pub const REGISTERED_NAME: &str = "Download Manager by Shakil Mahmud";
 /// MDM's Capabilities (Default apps' list of what it can open), under HKCU or HKLM.
 const CAPABILITIES: &str = r"Software\MisterDownloadManager\Capabilities";
 /// The ProgIDs MDM's Capabilities name: Default apps wants an application-specific one for each
@@ -8843,7 +8843,7 @@ pub fn set_torrent_handlers(on: bool, magnets: bool) {
             set(
                 CAPABILITIES,
                 Some("ApplicationDescription"),
-                // i18n: Windows' Settings → Default apps: what Mister Download Manager is
+                // i18n: Windows' Settings → Default apps: what Download Manager by Shakil Mahmud is
                 crate::i18n::t("Downloads files, videos and torrents"),
             );
             set(CAPABILITIES, Some("ApplicationIcon"), &icon);
@@ -9013,7 +9013,7 @@ fn others(handlers: &[Handler], exe: &str) -> Vec<String> {
 mod default_apps_tests {
     use super::{Handler, default_apps_uri, others};
 
-    const MDM: &str = r"C:\Program Files\Mister Download Manager\misterdownloadmanager.exe";
+    const MDM: &str = r"C:\Program Files\Download Manager by Shakil Mahmud\misterdownloadmanager.exe";
     const FDM: &str = r"C:\Program Files\Softdeluxe\Free Download Manager\fdm.exe";
 
     fn h(program: Option<&str>, name: Option<&str>) -> Handler {
@@ -9041,7 +9041,7 @@ mod default_apps_tests {
     #[test]
     fn another_default_is_named_once() {
         let fdm = || h(Some(FDM), Some("Free Download Manager"));
-        let ours = || h(Some(&MDM.to_uppercase()), Some("Mister Download Manager"));
+        let ours = || h(Some(&MDM.to_uppercase()), Some("Download Manager by Shakil Mahmud"));
         assert_eq!(others(&[fdm(), fdm()], MDM), ["Free Download Manager"]);
         assert_eq!(others(&[fdm(), ours()], MDM), ["Free Download Manager"]);
         assert!(others(&[ours(), ours()], MDM).is_empty());
@@ -9211,7 +9211,7 @@ fn startup_outdated(value: &str, exe: &std::path::Path) -> bool {
         .any(|a| a.eq_ignore_ascii_case(mdm_ipc::STARTUP))
 }
 
-/// Is Mister Download Manager in the user's Run key (set by Options or by the installer's
+/// Is Download Manager by Shakil Mahmud in the user's Run key (set by Options or by the installer's
 /// "Start when Windows starts")? The registry is the truth for Options → "Launch on startup".
 pub fn run_at_startup() -> bool {
     run_value().is_some_and(|name| {
@@ -9282,7 +9282,7 @@ mod startup_tests {
     use super::{startup_command, startup_outdated};
     use std::path::Path;
 
-    const EXE: &str = r"C:\Program Files\Mister Download Manager\misterdownloadmanager.exe";
+    const EXE: &str = r"C:\Program Files\Download Manager by Shakil Mahmud\misterdownloadmanager.exe";
 
     /// The entry Options and the installer write (#226): the program, quoted, then `/startup`.
     #[test]
@@ -14322,7 +14322,7 @@ pub mod netcheck {
     }
 
     /// Is `r` an enabled inbound rule that blocks `exe`, whatever its name? Windows' own alert makes
-    /// them (named after the program's description, "Mister Download Manager" too) when it is
+    /// them (named after the program's description, "Download Manager by Shakil Mahmud" too) when it is
     /// shown for a program that starts listening and isn't allowed, and a block rule wins over
     /// any allow rule.
     fn blocks_inbound(r: &Rule, exe: &Path) -> bool {
@@ -14346,7 +14346,7 @@ pub mod netcheck {
 
     /// The elevated `--firewall-allow` helper's change (#1663): two inbound rules that allow
     /// `exe` (this program's own file), TCP and UDP, on every network (domain, private, public),
-    /// named "Mister Download Manager"; this program's earlier ones are replaced. The inbound
+    /// named "Download Manager by Shakil Mahmud"; this program's earlier ones are replaced. The inbound
     /// rules that block `exe` (Windows' own alert makes them, see [`blocks_inbound`]) are turned
     /// off, not deleted: they stay listed, as #2545's Unblock leaves outbound ones. Nothing else
     /// is touched.
@@ -14374,7 +14374,7 @@ pub mod netcheck {
                 rule.SetName(&BSTR::from(crate::win32::REGISTERED_NAME))
                     .map_err(e)?;
                 rule.SetDescription(&BSTR::from(
-                    "Lets other peers connect to Mister Download Manager for torrents.",
+                    "Lets other peers connect to Download Manager by Shakil Mahmud for torrents.",
                 ))
                 .map_err(e)?;
                 rule.SetApplicationName(&BSTR::from(exe.display().to_string()))

@@ -12,15 +12,15 @@ use crate::dialogs::{Outcome, window};
 use crate::winui::{self, ButtonKind, r};
 
 /// The repository: problem reports, releases, source, licences.
-pub const REPO: &str = "https://github.com/anefzaoui/misterdownloadmanager";
+pub const REPO: &str = "https://github.com/shakilmahmud-alt/misterdownloadmanager";
 /// The creator's GitHub Sponsors page: Help → Support MDM, About's last line. The website, the
 /// extension's popup and the repository's Sponsor button (.github/FUNDING.yml) point there too.
 pub const SPONSORS: &str = "https://github.com/sponsors/anefzaoui";
 pub(crate) const LATEST: &str =
-    "https://api.github.com/repos/anefzaoui/misterdownloadmanager/releases/latest";
+    "https://api.github.com/repos/shakilmahmud-alt/misterdownloadmanager/releases/latest";
 /// The repository on GitHub (`owner/name`): its release pages when GitHub's API refuses for its
 /// rate limit (#1337).
-const REPO_PATH: &str = "anefzaoui/misterdownloadmanager";
+const REPO_PATH: &str = "shakilmahmud-alt/misterdownloadmanager";
 /// The running version (`0.6.0-pre.1` between releases, `0.6.0` for one): mdm-version, from
 /// Cargo.toml's one line.
 pub const VERSION: &str = mdm_version::VERSION;
@@ -248,7 +248,7 @@ fn check_against(rt: &tokio::runtime::Handle, ctx: &egui::Context, current: &'st
 fn settled(joined: Result<Result<Found, String>, tokio::task::JoinError>) -> Result<Found, String> {
     joined.unwrap_or_else(|e| {
         tracing::warn!("the update check stopped: {e}");
-        Err(crate::i18n::t("Mister Download Manager hit an internal error").to_owned())
+        Err(crate::i18n::t("Download Manager by Shakil Mahmud hit an internal error").to_owned())
     })
 }
 
@@ -592,7 +592,7 @@ impl Updates {
                     Some(Ok(Found::Latest)) => {
                         let line = crate::i18n::fmt(
                             crate::i18n::t(
-                                "You have the latest version of Mister Download Manager ({version}).",
+                                "You have the latest version of Download Manager by Shakil Mahmud ({version}).",
                             ),
                             &[("version", VERSION)],
                         );
@@ -615,13 +615,13 @@ impl Updates {
                         let line = if self.switch {
                             crate::i18n::t(
                                 // i18n: Check for updates, offered once by the copy of MDM made for Windows 7 when it runs on Windows 10 or 11: what it is
-                                "This copy of Mister Download Manager is made for Windows 7, and this PC runs a newer Windows.",
+                                "This copy of Download Manager by Shakil Mahmud is made for Windows 7, and this PC runs a newer Windows.",
                             )
                             .to_owned()
                         } else {
                             crate::i18n::fmt(
                                 crate::i18n::t(
-                                    "Mister Download Manager {version} is available (released {date}).",
+                                    "Download Manager by Shakil Mahmud {version} is available (released {date}).",
                                 ),
                                 &[("version", &rel.version), ("date", &rel.date)],
                             )
@@ -1016,7 +1016,7 @@ impl About {
         window(
             ctx,
             "about",
-            "About Mister Download Manager",
+            "About Download Manager by Shakil Mahmud",
             [
                 420.0,
                 236.0 + extra + crate::app::phone::phone_buttons_extra(ctx, 1),
@@ -1035,14 +1035,14 @@ impl About {
                     &p,
                     o.x + 80.0,
                     o.y + 28.0,
-                    crate::i18n::t("Mister Download Manager"),
+                    crate::i18n::t("Download Manager by Shakil Mahmud"),
                     ink,
                 );
                 spoken_line(
                     ui,
                     r(o, 80.0, 14.0, 324.0, 18.0),
                     "about-name",
-                    crate::i18n::t("Mister Download Manager"),
+                    crate::i18n::t("Download Manager by Shakil Mahmud"),
                 );
                 let version = crate::i18n::fmt(
                     crate::i18n::t("Version {version} ({commit})"),
@@ -1119,52 +1119,32 @@ impl About {
                     x += w + 18.0;
                     at
                 };
-                let (home, source, people, credits, privacy) = (
-                    place("Home page"),
-                    place("Source code"),
-                    place("Contributors"),
-                    place("Licenses and credits"),
-                    // i18n: About's link: the website's privacy policy (what MDM sends and keeps)
-                    place("Privacy policy"),
-                );
+                let (home, facebook, email) = (place("Home page"), place("Facebook"), place("Email"));
                 if winui::link(ui, &p, home.0, home.1, "Home page", "home") {
-                    open_page("");
+                    crate::launch::open("https://shakilmahmud.vercel.app");
                 }
-                if winui::link(ui, &p, source.0, source.1, "Source code", "source") {
+                if winui::link(ui, &p, facebook.0, facebook.1, "Facebook", "facebook") {
+                    crate::launch::open("https://facebook.com/shakilmahmud.rj/");
+                }
+                if winui::link(ui, &p, email.0, email.1, "Email", "email") {
+                    crate::launch::open("mailto:msmraqeeb@gmail.com");
+                }
+                y += 22.0;
+                if winui::link(ui, &p, o.x + 80.0, y, "Source code", "source") {
                     crate::launch::open(REPO);
                 }
-                // Who sent the pull requests, opened the issues and joined the conversations: the
-                // website builds the list from GitHub at every build, so it is never stale.
-                if winui::link(ui, &p, people.0, people.1, "Contributors", "contributors")
-                    && !crate::offscreen()
-                {
-                    crate::launch::open(contributors_page(crate::i18n::code()));
-                }
-                if winui::link(
-                    ui,
-                    &p,
-                    credits.0,
-                    credits.1,
-                    "Licenses and credits",
-                    "credits",
-                ) {
+                if winui::link(ui, &p, o.x + 190.0, y, "Licenses and credits", "credits") {
                     crate::launch::open(format!("{REPO}/blob/main/ATTRIBUTION.md"));
                 }
-                if winui::link(ui, &p, privacy.0, privacy.1, "Privacy policy", "privacy") {
-                    open_privacy();
-                }
-                // Its own row under them: the creator's Sponsors page (Help → Support MDM).
+                // GPL: the original author's credit and the note that this is a modified version.
                 y += 22.0;
-                if winui::link(
-                    ui,
+                winui::text(
                     &p,
                     o.x + 80.0,
-                    y,
-                    "Support MDM on GitHub Sponsors",
-                    "support",
-                ) {
-                    support();
-                }
+                    y + 7.0,
+                    "Based on Mister Download Manager by Ahmed Nefzaoui. Modified 2026.",
+                    winui::MUTED(),
+                );
                 // The last row ends above OK (at 204 when it fits as planned).
                 crate::dialogs::grow_px(ui.ctx(), "about", y + 12.0 - (o.y + 194.0));
                 let ok_at = if crate::app::phone::active(ui.ctx()) {
@@ -1381,7 +1361,7 @@ impl TellFriend {
     pub(crate) fn message() -> String {
         crate::i18n::fmt(
             crate::i18n::t(
-                "I download with Mister Download Manager: fast, free, and it looks like the download manager you already know. {link}",
+                "I download with Download Manager by Shakil Mahmud: fast, free, and it looks like the download manager you already know. {link}",
             ),
             &[("link", SITE)],
         )
@@ -1507,7 +1487,7 @@ impl TellFriend {
                             .collect::<String>()
                             .replace('+', "%20")
                     };
-                    let subject = crate::i18n::t("Mister Download Manager");
+                    let subject = crate::i18n::t("Download Manager by Shakil Mahmud");
                     let opened = open::that_detached(format!(
                         "mailto:?subject={}&body={}",
                         enc(subject),

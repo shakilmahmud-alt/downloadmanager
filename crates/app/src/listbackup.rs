@@ -181,7 +181,7 @@ impl Refused {
             Refused::Empty => crate::i18n::t("There is nothing to import: the file is empty.").into(),
             // i18n: Import download list: the file picked is something else than a download list saved with Tasks → Export → Download list backup...
             Refused::NotBackup => crate::i18n::t(
-                "This file isn't a Mister Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM.",
+                "This file isn't a Download Manager by Shakil Mahmud download list. Save one with Tasks → Export → Download list backup... in the other MDM.",
             )
             .into(),
             // i18n: Import download list: the file picked is far larger than a download list could be (over 512 MB)
@@ -191,7 +191,7 @@ impl Refused {
             Refused::Newer(version) => crate::i18n::fmt(
                 // i18n: Import download list: the file was saved by a newer version of MDM whose list this one can't read; {version} = that version, like 0.9.0
                 crate::i18n::t(
-                    "This download list was saved by a newer Mister Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again.",
+                    "This download list was saved by a newer Download Manager by Shakil Mahmud ({version}), and this version can't read its downloads. Update MDM, then import it again.",
                 ),
                 &[("version", &crate::i18n::ltr(version))],
             ),
@@ -896,8 +896,8 @@ impl ImportWindow {
         let holds = tn(
             total,
             // i18n: Import download list: what the file holds; {file} = its name; {version} = the MDM that saved it (like 0.6.0); {n} = how many downloads
-            "{file} was saved by Mister Download Manager {version} and holds {n} download.",
-            "{file} was saved by Mister Download Manager {version} and holds {n} downloads.",
+            "{file} was saved by Download Manager by Shakil Mahmud {version} and holds {n} download.",
+            "{file} was saved by Download Manager by Shakil Mahmud {version} and holds {n} downloads.",
         );
         let mut out = vec![fmt(
             &holds,

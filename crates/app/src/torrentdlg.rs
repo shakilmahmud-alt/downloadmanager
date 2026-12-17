@@ -1898,7 +1898,7 @@ impl TorrentSettings {
                     ui,
                     pos2(o.x + 14.0, o.y + 154.0),
                     &mut self.assoc,
-                    "Open magnet links and .torrent files with Mister Download Manager",
+                    "Open magnet links and .torrent files with Download Manager by Shakil Mahmud",
                     true,
                 );
                 winui::fit(

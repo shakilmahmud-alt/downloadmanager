@@ -1,4 +1,4 @@
-; Mister Download Manager's Windows installer (Inno Setup 6). Built by tools/installer/build.ps1,
+; Download Manager by Shakil Mahmud's Windows installer (Inno Setup 6). Built by tools/installer/build.ps1,
 ; which passes /DAppVersion=..., /DFileVersion=..., /DArch=... and /DBin=... and, when a
 ; certificate is set up, /DSign with /Smdmsign=...; /DWin7 for Windows 7's build (build.ps1
 ; -Windows7, docs/windows-7.md); or, for programs signed elsewhere (SignPath, release.yml),
@@ -20,7 +20,7 @@
 #ifndef FileVersion
   #error FileVersion is not set: build with tools/installer/build.ps1 (tools/release/version.py)
 #endif
-#define AppName "Mister Download Manager"
+#define AppName "Download Manager by Shakil Mahmud"
 #define AppExe "misterdownloadmanager.exe"
 #define HostExe "misterdownloadmanager-nmhost.exe"
 #define Root "..\.."
@@ -41,14 +41,14 @@
 
 [Setup]
 ; Never change AppId: upgrades and the uninstaller find the installation by it.
-AppId={{667DB4D8-32C2-4487-A0E5-5825BF29778C}
+AppId={{B3A1F6C2-7D4E-4B8A-9C51-2E6F0A9D4C17}
 AppName={#AppName}
 AppVersion={#AppVersion}
 AppVerName={#AppName} {#AppVersion}
-AppPublisher=Ahmed Nefzaoui
-AppPublisherURL=https://github.com/anefzaoui/misterdownloadmanager
-AppSupportURL=https://github.com/anefzaoui/misterdownloadmanager/issues
-AppUpdatesURL=https://github.com/anefzaoui/misterdownloadmanager/releases
+AppPublisher=Shakil Mahmud
+AppPublisherURL=https://shakilmahmud.vercel.app
+AppSupportURL=https://github.com/shakilmahmud-alt/misterdownloadmanager/issues
+AppUpdatesURL=https://github.com/shakilmahmud-alt/misterdownloadmanager/releases
 AppCopyright=Copyright (C) 2026 Ahmed Nefzaoui
 DefaultDirName={autopf}\{#AppName}
 DisableProgramGroupPage=yes

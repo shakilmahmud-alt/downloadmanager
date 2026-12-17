@@ -1,5 +1,5 @@
 //! labserver: an HTTP Range server with a request log and fault injection.
-//! Used in-process by Mister Download Manager's tests and standalone for the behaviour lab (notes/BEHAVIOR-LAB.md).
+//! Used in-process by Download Manager by Shakil Mahmud's tests and standalone for the behaviour lab (notes/BEHAVIOR-LAB.md).
 
 pub mod content;
 pub mod debrid;
