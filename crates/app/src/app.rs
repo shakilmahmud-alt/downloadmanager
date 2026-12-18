@@ -14238,17 +14238,9 @@ impl App {
             Cmd::Shortcuts => self.shortcuts = Some(crate::help::Shortcuts),
             Cmd::ReportProblem => crate::help::report_problem(),
             // The phone: its own Updates page (Google Play's edition: where updates come from).
-            Cmd::CheckUpdates if phone::active(ctx) => {
-                self.phone_open(phone::PhonePage::System(Box::new(
-                    phonesystem::SystemPage::Updates(phonesystem::UpdatesPage::new()),
-                )));
-            }
+            // Updates are by hand: the website's Download page has the newest files.
             Cmd::CheckUpdates => {
-                if self.updates.is_none() {
-                    self.updates = Some(crate::help::Updates::check(&self.rt, ctx));
-                }
-                // The automatic check's, waiting (#1773): asked for now, it shows at once.
-                self.updates_auto = false;
+                crate::launch::open_page(&format!("{}/download.html", crate::help::SITE));
             }
             // A phone: About is a page of its Settings (phoneoptions.rs about_rows).
             Cmd::About if phone::active(ctx) => {
@@ -20192,6 +20184,12 @@ impl App {
     /// runs (it was at most once a week). A new version's window comes to the front, as apps
     /// announce theirs. Not in off-screen test runs (their windows stay as asked).
     fn auto_update_check(&mut self, ctx: &egui::Context) {
+        // This build updates by hand: Help > Check for updates opens the website's Download page.
+        // No automatic check, no in-app updater (its releases need the original author's signature).
+        let _ = ctx;
+        if true {
+            return;
+        }
         // Windows 7's copy on Windows 10 or later (docs/windows-7.md): once, at the time of the
         // check at start, the offer to switch to the regular copy, in Check for updates' window
         // (its list and settings stay). Off-screen test runs only with their own feed, as below.
