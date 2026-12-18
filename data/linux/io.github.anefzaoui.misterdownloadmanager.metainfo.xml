@@ -4,14 +4,14 @@
   <id>io.github.anefzaoui.misterdownloadmanager</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
-  <name>Mister Download Manager</name>
+  <name>Download Manager by Shakil Mahmud</name>
   <summary>Download files faster and resume them</summary>
   <developer id="io.github.anefzaoui">
-    <name>Ahmed Nefzaoui</name>
+    <name>Shakil Mahmud</name>
   </developer>
   <description>
     <p>
-      Mister Download Manager (MDM) downloads each file over several connections at once, so it
+      Download Manager by Shakil Mahmud downloads each file over several connections at once, so it
       finishes sooner, and picks a broken download up where it stopped.
     </p>
     <p>
@@ -27,9 +27,9 @@
   <provides>
     <binary>misterdownloadmanager</binary>
   </provides>
-  <url type="homepage">https://misterdownloadmanager.com</url>
-  <url type="bugtracker">https://github.com/anefzaoui/misterdownloadmanager/issues</url>
-  <url type="vcs-browser">https://github.com/anefzaoui/misterdownloadmanager</url>
+  <url type="homepage">https://shakilmahmud.vercel.app/dmbyshakil</url>
+  <url type="bugtracker">https://github.com/shakilmahmud-alt/downloadmanager/issues</url>
+  <url type="vcs-browser">https://github.com/shakilmahmud-alt/downloadmanager</url>
   <url type="help">https://github.com/anefzaoui/misterdownloadmanager/blob/main/docs/getting-started.md</url>
   <screenshots>
     <screenshot type="default">

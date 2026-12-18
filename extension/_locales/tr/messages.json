@@ -126,7 +126,7 @@
     "message": "Yardım"
   },
   "popup_support": {
-    "message": "MDM'yi Destekleyin"
+    "message": "Download Manager'yi Destekleyin"
   },
   "popup_fix": {
     "message": "Nasıl düzeltilir"
@@ -385,19 +385,19 @@
     "message": "En iyi kaliteyi indir"
   },
   "video_sending": {
-    "message": "MDM'ye gönderiliyor..."
+    "message": "Download Manager'ye gönderiliyor..."
   },
   "video_added": {
-    "message": "MDM'ye eklendi"
+    "message": "Download Manager'ye eklendi"
   },
   "video_show": {
     "message": "Göster"
   },
   "video_no_answer": {
-    "message": "MDM yanıt vermedi"
+    "message": "Download Manager yanıt vermedi"
   },
   "video_get_mdm": {
-    "message": "MDM'yi yükle"
+    "message": "Download Manager'yi yükle"
   },
   "video_retry": {
     "message": "Tekrar dene"

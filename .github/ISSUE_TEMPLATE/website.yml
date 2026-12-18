@@ -8,7 +8,7 @@ body:
     id: page
     attributes:
       label: Page
-      placeholder: https://misterdownloadmanager.com/download.html
+      placeholder: https://shakilmahmud.vercel.app/dmbyshakil/download.html
     validations:
       required: true
   - type: textarea

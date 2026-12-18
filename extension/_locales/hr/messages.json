@@ -126,7 +126,7 @@
     "message": "Pomoć"
   },
   "popup_support": {
-    "message": "Podržite MDM"
+    "message": "Podržite Download Manager"
   },
   "popup_fix": {
     "message": "Kako to popraviti"
@@ -385,19 +385,19 @@
     "message": "Preuzmite najbolju kvalitetu"
   },
   "video_sending": {
-    "message": "Slanje u MDM..."
+    "message": "Slanje u Download Manager..."
   },
   "video_added": {
-    "message": "Dodano u MDM"
+    "message": "Dodano u Download Manager"
   },
   "video_show": {
     "message": "Prikaži"
   },
   "video_no_answer": {
-    "message": "MDM nije odgovorio"
+    "message": "Download Manager nije odgovorio"
   },
   "video_get_mdm": {
-    "message": "Preuzmi MDM"
+    "message": "Preuzmi Download Manager"
   },
   "video_retry": {
     "message": "Pokušaj ponovno"

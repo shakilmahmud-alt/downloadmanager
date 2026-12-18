@@ -126,7 +126,7 @@
     "message": "Bantuan"
   },
   "popup_support": {
-    "message": "Dukung MDM"
+    "message": "Dukung Download Manager"
   },
   "popup_fix": {
     "message": "Cara memperbaikinya"
@@ -385,19 +385,19 @@
     "message": "Unduh kualitas terbaik"
   },
   "video_sending": {
-    "message": "Mengirim ke MDM..."
+    "message": "Mengirim ke Download Manager..."
   },
   "video_added": {
-    "message": "Ditambahkan ke MDM"
+    "message": "Ditambahkan ke Download Manager"
   },
   "video_show": {
     "message": "Tampilkan"
   },
   "video_no_answer": {
-    "message": "MDM tidak menjawab"
+    "message": "Download Manager tidak menjawab"
   },
   "video_get_mdm": {
-    "message": "Dapatkan MDM"
+    "message": "Dapatkan Download Manager"
   },
   "video_retry": {
     "message": "Coba lagi"

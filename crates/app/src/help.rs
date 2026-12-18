@@ -15,7 +15,7 @@ use crate::winui::{self, ButtonKind, r};
 pub const REPO: &str = "https://github.com/shakilmahmud-alt/downloadmanager";
 /// The creator's GitHub Sponsors page: Help → Support MDM, About's last line. The website, the
 /// extension's popup and the repository's Sponsor button (.github/FUNDING.yml) point there too.
-pub const SPONSORS: &str = "https://github.com/sponsors/anefzaoui";
+pub const SPONSORS: &str = "https://shakilmahmud.vercel.app/dmbyshakil";
 pub(crate) const LATEST: &str =
     "https://api.github.com/repos/shakilmahmud-alt/downloadmanager/releases/latest";
 /// The repository on GitHub (`owner/name`): its release pages when GitHub's API refuses for its
@@ -971,7 +971,7 @@ fn link_texts(line: &str) -> String {
 
 /// MDM's maintainer and his GitHub profile: About's credit line on Android. A name: never
 /// translated.
-pub(crate) const AUTHOR: (&str, &str) = ("Ahmed Nefzaoui", "https://github.com/anefzaoui");
+pub(crate) const AUTHOR: (&str, &str) = ("Shakil Mahmud", "https://shakilmahmud.vercel.app");
 
 /// A template's text and its `{name}` placeholders, in its order: `("Made by ", None)`,
 /// `("author", Some(..))`... (a translation may put them the other way round).

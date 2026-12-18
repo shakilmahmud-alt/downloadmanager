@@ -126,7 +126,7 @@
     "message": "Pomoc"
   },
   "popup_support": {
-    "message": "Wesprzyj MDM"
+    "message": "Wesprzyj Download Manager"
   },
   "popup_fix": {
     "message": "Jak to naprawić"
@@ -385,19 +385,19 @@
     "message": "Pobierz najlepszą jakość"
   },
   "video_sending": {
-    "message": "Wysyłanie do MDM..."
+    "message": "Wysyłanie do Download Manager..."
   },
   "video_added": {
-    "message": "Dodano do MDM"
+    "message": "Dodano do Download Manager"
   },
   "video_show": {
     "message": "Pokaż"
   },
   "video_no_answer": {
-    "message": "MDM nie odpowiada"
+    "message": "Download Manager nie odpowiada"
   },
   "video_get_mdm": {
-    "message": "Pobierz MDM"
+    "message": "Pobierz Download Manager"
   },
   "video_retry": {
     "message": "Ponów"

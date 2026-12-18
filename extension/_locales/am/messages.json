@@ -385,19 +385,19 @@
     "message": "ምርጡን ጥራት ያውርዱ"
   },
   "video_sending": {
-    "message": "ወደ MDM በመላክ ላይ..."
+    "message": "ወደ Download Manager በመላክ ላይ..."
   },
   "video_added": {
-    "message": "ወደ MDM ታክሏል"
+    "message": "ወደ Download Manager ታክሏል"
   },
   "video_show": {
     "message": "አሳይ"
   },
   "video_no_answer": {
-    "message": "MDM ምላሽ አልሰጠም"
+    "message": "Download Manager ምላሽ አልሰጠም"
   },
   "video_get_mdm": {
-    "message": "MDM ያግኙ"
+    "message": "Download Manager ያግኙ"
   },
   "video_retry": {
     "message": "እንደገና ይሞክሩ"

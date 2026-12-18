@@ -126,7 +126,7 @@
     "message": "Ajutor"
   },
   "popup_support": {
-    "message": "Susține MDM"
+    "message": "Susține Download Manager"
   },
   "popup_fix": {
     "message": "Cum se remediază"
@@ -385,19 +385,19 @@
     "message": "Descărcați cea mai bună calitate"
   },
   "video_sending": {
-    "message": "Se trimite către MDM..."
+    "message": "Se trimite către Download Manager..."
   },
   "video_added": {
-    "message": "Adăugat la MDM"
+    "message": "Adăugat la Download Manager"
   },
   "video_show": {
     "message": "Afișați"
   },
   "video_no_answer": {
-    "message": "MDM nu a răspuns"
+    "message": "Download Manager nu a răspuns"
   },
   "video_get_mdm": {
-    "message": "Obțineți MDM"
+    "message": "Obțineți Download Manager"
   },
   "video_retry": {
     "message": "Reîncercați"

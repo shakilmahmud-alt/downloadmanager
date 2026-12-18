@@ -126,7 +126,7 @@
     "message": "Pomocník"
   },
   "popup_support": {
-    "message": "Podporte MDM"
+    "message": "Podporte Download Manager"
   },
   "popup_fix": {
     "message": "Ako to opraviť"
@@ -385,19 +385,19 @@
     "message": "Stiahnuť najlepšiu kvalitu"
   },
   "video_sending": {
-    "message": "Odosiela sa do MDM..."
+    "message": "Odosiela sa do Download Manager..."
   },
   "video_added": {
-    "message": "Pridané do MDM"
+    "message": "Pridané do Download Manager"
   },
   "video_show": {
     "message": "Zobraziť"
   },
   "video_no_answer": {
-    "message": "MDM neodpovedal"
+    "message": "Download Manager neodpovedal"
   },
   "video_get_mdm": {
-    "message": "Získať MDM"
+    "message": "Získať Download Manager"
   },
   "video_retry": {
     "message": "Znova"

@@ -126,7 +126,7 @@
     "message": "Trợ giúp"
   },
   "popup_support": {
-    "message": "Hỗ trợ MDM"
+    "message": "Hỗ trợ Download Manager"
   },
   "popup_fix": {
     "message": "Cách khắc phục"
@@ -385,19 +385,19 @@
     "message": "Tải xuống chất lượng tốt nhất"
   },
   "video_sending": {
-    "message": "Đang gửi đến MDM..."
+    "message": "Đang gửi đến Download Manager..."
   },
   "video_added": {
-    "message": "Đã thêm vào MDM"
+    "message": "Đã thêm vào Download Manager"
   },
   "video_show": {
     "message": "Hiển thị"
   },
   "video_no_answer": {
-    "message": "MDM không phản hồi"
+    "message": "Download Manager không phản hồi"
   },
   "video_get_mdm": {
-    "message": "Tải MDM"
+    "message": "Tải Download Manager"
   },
   "video_retry": {
     "message": "Thử lại"
