@@ -46,8 +46,9 @@ pub fn chromium_ids() -> Vec<&'static str> {
 /// The extension's page in the Chrome Web Store (Chrome, Edge, Brave, Opera and Vivaldi all
 /// install from it), once it is listed: the listing's own address, its name then its ID.
 pub fn store_page() -> Option<String> {
-    store_id()
-        .map(|id| format!("https://chromewebstore.google.com/detail/mister-download-manager/{id}"))
+    // Download Manager by Shakil Mahmud is not listed in any store: the app opens the tutorial
+    // that adds the extension by hand (the unpacked one, whose ID the host serves).
+    None
 }
 
 /// The tutorial that adds the extension: from the stores, and by hand (a build of its own, or
@@ -122,7 +123,7 @@ mod tests {
         // A placeholder store ID is never served, registered or linked.
         assert_eq!(store_id().is_some(), valid_id(STORE_ID));
         assert!(chromium_ids().iter().all(|id| valid_id(id)));
-        assert_eq!(store_page().is_some(), store_id().is_some());
+        assert_eq!(store_page(), None);
     }
 
     /// The store's copy and the app folder's (unpacked) both reach the host: the manifests'
@@ -135,12 +136,6 @@ mod tests {
         assert!(
             ids.contains(&UNPACKED_ID) && ids.contains(&STORE_ID),
             "{ids:?}"
-        );
-        assert_eq!(
-            store_page().as_deref(),
-            Some(
-                "https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp"
-            )
         );
     }
 

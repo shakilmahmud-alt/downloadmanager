@@ -12,6 +12,11 @@ jobs:
     - run: choco install innosetup nasm -y
     - run: ./tools/installer/build.ps1
       shell: pwsh
+    - name: Browser extension files
+      shell: pwsh
+      run: |
+        Compress-Archive -Path target/extension/chromium/* -DestinationPath target/dist/DownloadManagerByShakilMahmud-extension-chromium.zip
+        Copy-Item target/extension/mdm-firefox.xpi target/dist/DownloadManagerByShakilMahmud-extension-firefox.xpi
     - uses: actions/upload-artifact@v4
       with:
         name: windows
