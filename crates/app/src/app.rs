@@ -15717,24 +15717,9 @@ impl App {
                 // would make taller than the screen (langpick.rs).
                 I("&Language...", Cmd::ChooseLanguage, true, false),
             ],
-            // IDM's Help menu, ours (D-020): pages of the user guide (docs/); "Video downloads" stands
-            // where IDM has "Grabber Help"; "Report a problem" where "Contact IDM Support";
-            // Keyboard shortcuts added; no Tip of the Day.
+            // Help menu: no guide pages (Help contents, Tutorials, Scheduler and queues, Video
+            // downloads); "Report a problem" where "Contact IDM Support"; no Tip of the Day.
             _ => vec![
-                I("H&elp contents", Cmd::HelpPage("README.md"), true, false),
-                I(
-                    "&Tutorials",
-                    Cmd::HelpPage("README.md#tutorials"),
-                    true,
-                    false,
-                ),
-                I(
-                    "&Scheduler and queues",
-                    Cmd::HelpPage("queues-and-scheduler.md"),
-                    true,
-                    false,
-                ),
-                I("&Video downloads", Cmd::HelpPage("video.md"), true, false),
                 I("&Keyboard shortcuts", Cmd::Shortcuts, true, false),
                 Sep,
                 I(
