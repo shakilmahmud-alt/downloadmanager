@@ -15,20 +15,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/shakilmahmud-alt/downloadmanager/releases/latest"><img src="docs/images/mac-luna.webp" alt="Download Manager by Shakil Mahmud on macOS in its Luna look: the categories, the toolbar and the download list" width="920"></a>
+  <a href="https://github.com/shakilmahmud-alt/downloadmanager/releases/latest"><img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/github/mac-luna.jpeg" alt="Download Manager by Shakil Mahmud on macOS in its Luna look: the categories, the toolbar and the download list" width="920"></a>
 </p>
 
 <p align="center">
   <img src="docs/images/platforms.svg" alt="Runs on Windows 10 and 11, macOS, Linux (Ubuntu, Debian, Fedora, Mint, Arch, openSUSE), Android (the APK now, Google Play later) and Windows 7 SP1" width="807">
-</p>
-
-<p align="center">
-  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/daily?language=Rust" alt="Mister Download Manager on Trendshift: number 1 Rust repository of the day" width="200" height="44"></a>
-  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/weekly?language=Rust" alt="Mister Download Manager on Trendshift: number 1 Rust repository of the week" width="200" height="44"></a><br>
-  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/weekly" alt="Mister Download Manager on Trendshift: number 3 repository of the week, all languages" width="200" height="44"></a>
-  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/daily" alt="Mister Download Manager on Trendshift: number 4 repository of the day, all languages" width="200" height="44"></a><br>
-  <a href="https://github.com/shakilmahmud-alt/downloadmanager/stargazers"><img src="https://img.shields.io/github/stars/anefzaoui/misterdownloadmanager?style=social&label=Star%20MDM" alt="Star Mister Download Manager on GitHub" height="28"></a><br>
-  <sub>⭐ <b>Like it? Give it a star.</b> MDM has no ads and no marketing budget: stars are how people find it.</sub>
 </p>
 
 <p align="center">
@@ -52,15 +43,15 @@
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/TATDxWuu4Q8"><img src="docs/images/film-thumb.webp" alt="Mister Download Manager film, 1:09, plays on YouTube" width="880"></a>
+  <img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/github/film-thumb.webp" alt="Download Manager by Shakil film, 1:09, plays on YouTube" width="880">
 </p>
 
 | 🚀 [Download](#download) | ⚡ [Why switch](#why-switch-from-idm) | 🖼️ [Screenshots](#screenshots) | ✨ [Getting started](docs/getting-started.md) | 📜 [Help and tutorials](docs/README.md) |
 | --- | --- | --- | --- | --- |
 
 <p align="center">
-  <b>📱 MDM for Android: the APKs are on the download page, Google Play is coming</b><br>
-  <a href="#on-android"><img src="docs/images/android-play-shots.webp" width="920" alt="Mister Download Manager on Android: the download list, a video's quality picker, a torrent's files, resuming after a drop, queues and the scheduler, the built-in browser finding a video, and the same app on a computer"></a>
+  <b>📱 DM by Shakil for Android: the APKs are on the download page, Google Play is coming</b><br>
+  <a href="#on-android"><img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/github/android-play-shots.jpeg" width="920" alt="Download Manager by Shakil on Android: the download list, a video's quality picker, a torrent's files, resuming after a drop, queues and the scheduler, the built-in browser finding a video, and the same app on a computer"></a>
 </p>
 
 ## Why switch from IDM?
@@ -70,12 +61,12 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/races-dark.svg">
-    <img src="docs/images/races-light.svg" alt="Three races. A big 1 GB file: Mister Download Manager 1 second, IDM 5.5 seconds, 5 times faster. A small file: instantly versus 3.1 seconds, over 100 times faster. A shaky connection: 1.6 seconds versus 5.4 seconds, 3 times faster." width="880">
+    <img src="docs/images/races-light.svg" alt="Three races. A big 1 GB file: Download Manager by Shakil 1 second, IDM 5.5 seconds, 5 times faster. A small file: instantly versus 3.1 seconds, over 100 times faster. A shaky connection: 1.6 seconds versus 5.4 seconds, 3 times faster." width="880">
   </picture>
 </p>
 
 <!-- compare:start -->
-| | Mister Download Manager | IDM 6.42 |
+| | Download Manager by Shakil | IDM 6.42 |
 | --- | --- | --- |
 | Download a big file (1 GB) | **1 second** | 5.5 seconds |
 | Download a small file | **instantly** | 3.1 seconds |
@@ -104,8 +95,8 @@ one:
 
 | File | Choose it when |
 | --- | --- |
-| **`...-setup.exe`** | **Not sure? Take this one.** It installs MDM, connects it to your browser and asks your language. |
-| `...-portable.zip` | You want MDM on a USB stick or without installing: unzip and run. Everything stays in its folder. |
+| **`...-setup.exe`** | **Not sure? Take this one.** It installs DM by Shakil, connects it to your browser and asks your language. |
+| `...-portable.zip` | You want DM by Shakil on a USB stick or without installing: unzip and run. Everything stays in its folder. |
 | `...-x64.zip` | You want the plain programs without an installer. |
 | `...-setup-arm64.exe`, `...-portable-arm64.zip`, `...-arm64.zip` | The same three for **Windows on ARM** (Snapdragon and other ARM PCs). |
 | `...-setup-x86.exe`, `...-portable-x86.zip`, `...-x86.zip` | The same three for **32-bit Windows 10**. |
@@ -113,51 +104,33 @@ one:
 | `...-extension-chromium.zip` | You want to add the browser extension by hand (Chrome, Edge, Brave, Opera, Vivaldi). From the stores is easier: [Add to Chrome](https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp), [Add to Firefox](https://addons.mozilla.org/firefox/addon/mister-download-manager/). |
 
 The ARM64 and 32-bit files come with every release from 0.6.0; **Check for updates** keeps each
-copy on its own processor's files. Every Windows installer and zip brings MDM's own ffmpeg for its
+copy on its own processor's files. Every Windows installer and zip brings DM by Shakil's own ffmpeg for its
 processor, so a video's first download fetches no ffmpeg ([more](docs/video.md#yt-dlp-and-ffmpeg)).
 
 > [!NOTE]
 > Windows may say *"Windows protected your PC"* the first time, because this early version isn't
 > code-signed yet. Click **More info**, then **Run anyway**.
->
-> Your antivirus flags it? See [My antivirus flags MDM](https://misterdownloadmanager.com/help/troubleshooting.html#antivirus): how to check that your copy is genuine, and report the false alarm.
 
-Or with [WinGet](https://learn.microsoft.com/windows/package-manager/winget/), Windows' package
-manager: in a terminal, the first line installs MDM and the second updates it.
-
-```powershell
-winget install AhmedNefzaoui.MisterDownloadManager
-winget upgrade AhmedNefzaoui.MisterDownloadManager
-```
-
-Or from [SourceForge](https://sourceforge.net/projects/mister-download-manager.mirror/), an
+Or from [SourceForge](https://sourceforge.net/projects/dm-by-shakil-mahmud/), an
 automatic, exact copy of the GitHub releases (SourceForge shows ads around its downloads), where
-MDM has SourceForge's *Users Love Us* award:
+DM by Shakil has SourceForge's *Users Love Us* award:
 
 <p align="center">
-  <a href="https://sourceforge.net/projects/mister-download-manager.mirror/files/latest/download"><img align="middle" src="https://a.fsdn.com/con/app/sf-download-button" srcset="https://a.fsdn.com/con/app/sf-download-button?button_size=2x 2x" alt="Download Mister Download Manager from SourceForge" width="276" height="48"></a>
-  &nbsp;&nbsp;
-  <a href="https://sourceforge.net/projects/mister-download-manager.mirror/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="website/assets/badges/sourceforge-users-love-us-dark.svg">
-    <img align="middle" src="website/assets/badges/sourceforge-users-love-us.svg" alt="SourceForge's Users Love Us award for Mister Download Manager" width="96" height="96">
-  </picture></a>
-  <br>
-  <a href="https://sourceforge.net/projects/mister-download-manager.mirror/files/"><img src="https://img.shields.io/sourceforge/dt/mister-download-manager?logo=sourceforge&label=downloads%20from%20SourceForge" alt="Downloads from SourceForge"></a>
+  <a href="https://sourceforge.net/projects/dm-by-shakil-mahmud/"><img align="middle" src="https://a.fsdn.com/con/app/sf-download-button" srcset="https://a.fsdn.com/con/app/sf-download-button?button_size=2x 2x" alt="Download Manager by Shakil from SourceForge" width="276" height="48"></a>
 </p>
 
 ### Code signing policy
 
 Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
-Which Windows files are signed, who reviews and approves them, and what MDM sends over the
-network: [code signing policy](https://misterdownloadmanager.com/code-signing-policy.html).
+Which Windows files are signed, who reviews and approves them.
 
 ### On Linux
 
-MDM runs on Linux too, tested on Ubuntu 24.04, Debian 12 and Fedora with GNOME, KDE Plasma, Xfce
+DM by Shakil runs on Linux too, tested on Ubuntu 24.04, Debian 12 and Fedora with GNOME, KDE Plasma, Xfce
 and Cinnamon, on X11 and in Wayland sessions: the tray, dark mode, browser integration (Ubuntu's
 Snap Firefox included) and the packages' installs. Not there yet: screen readers (Orca) don't
 read its windows, and Flatpak browsers can't reach it ([more](docs/getting-started.md#on-linux)).
-Running downloads show their progress on MDM's icon in the dock (Ubuntu Dock, KDE Plasma and
+Running downloads show their progress on DM by Shakil's icon in the dock (Ubuntu Dock, KDE Plasma and
 other docks that can show it), as they do on the Windows taskbar and in the macOS Dock.
 On KDE Plasma and GNOME the tray icon takes the panel's colour, light or dark, like the icons
 beside it, and **Show in folder** opens the file manager you chose for folders.
@@ -173,38 +146,38 @@ Up to version 0.2.4, the files' names end in `-experimental`.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/main-linux-dark.webp">
-    <img src="docs/images/main-linux.webp" alt="Mister Download Manager's main window on Ubuntu's GNOME desktop" width="620">
+    <source media="(prefers-color-scheme: dark)" srcset="https://shakilmahmud.vercel.app/dmbyshakil/assets/github/main-linux-dark.jpeg">
+    <img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/github/main-linux.jpeg" alt="Download Manager by Shakil's main window on Ubuntu's GNOME desktop" width="620">
   </picture>
 </p>
 
 ### On a Mac
 
-MDM runs on **macOS** 11 and later, on Apple Silicon and Intel: its `.dmg` files are on the same
+DM by Shakil runs on **macOS** 11 and later, on Apple Silicon and Intel: its `.dmg` files are on the same
 download page (up to version 0.5.2, named `-experimental`). The Mac app isn't notarized by Apple
 yet: the table says how to open it the first time. I haven't tried
 them on a Mac myself yet: [tell me how it went](https://github.com/shakilmahmud-alt/downloadmanager/issues/new/choose).
 
 | File | For |
 | --- | --- |
-| `...-macos-arm64.dmg` | Mac with Apple Silicon (M1 or later). Open it and drag MDM to Applications. The first time, right-click the app and choose **Open**. |
+| `...-macos-arm64.dmg` | Mac with Apple Silicon (M1 or later). Open it and drag DM by Shakil to Applications. The first time, right-click the app and choose **Open**. |
 | `...-macos-x86_64.dmg` | Mac with an Intel processor, the same way. |
 
 ### On Android
 
-MDM runs on Android phones too, with its own interface laid out for a finger, downloads that go
+DM by Shakil runs on Android phones too, with its own interface laid out for a finger, downloads that go
 on in the background with their notifications, and links shared to it from other apps. It has
 its own web browser, with tabs, private tabs and an ad and tracker blocker that is on to begin
 with (Brave's adblock-rust over EasyList and EasyPrivacy, a shield per site to turn it off),
-whose downloads and videos go straight to MDM ([docs/android-browser.md](docs/android-browser.md)).
+whose downloads and videos go straight to DM by Shakil ([docs/android-browser.md](docs/android-browser.md)).
 From version 0.6.0 the download page has its APKs, named `...-android-<processor>.apk`; the
 `-android-universal.apk` fits any phone or tablet (Android 8.0 or later). It's coming soon to Google
-Play too. [MDM on Android](docs/android.md) says what is in it; to build it yourself, see
+Play too. [DM by Shakil on Android](docs/android.md) says what is in it; to build it yourself, see
 [android/README.md](android/README.md).
 
 ## In your language
 
-Every language Windows 11 offers, **87 in all**. MDM asks on its first start, and you can change
+Every language Windows 11 offers, **87 in all**. DM by Shakil asks on its first start, and you can change
 it any time in **View → Language**. Arabic, Hebrew, Persian, Urdu and Uyghur get a fully mirrored,
 right-to-left window.
 
@@ -308,24 +281,24 @@ right-to-left window.
     <td width="50%"><img src="docs/images/video-button-page.webp" alt="The Download video button over a video file playing in Chrome"><br><sub><b>Any video on any page</b>: drag the button where you like, it stays there.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/images/progress.webp" alt="The progress window of a download: every connection's share of the file, the live speed and the time left"><br><sub><b>Watch it fly</b>: every connection's share of the file, live speed and time left.</sub></td>
-    <td width="50%"><img src="docs/images/main-dark.webp" alt="The main window in dark mode"><br><sub><b>Dark mode</b> that follows Windows.</sub></td>
+    <td width="50%"><img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/screens/progress-light.webp" alt="The progress window of a download: every connection's share of the file, the live speed and the time left"><br><sub><b>Watch it fly</b>: every connection's share of the file, live speed and time left.</sub></td>
+    <td width="50%"><img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/screens/main-dark.webp" alt="The main window in dark mode"><br><sub><b>Dark mode</b> that follows Windows.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/images/add-url.webp" alt="The Add URL window"><br><sub><b>Add a download</b>: paste a link, or let MDM catch it from your browser.</sub></td>
-    <td><img src="docs/images/add-torrent.webp" alt="The Add torrent window, with the torrent's files to pick from"><br><sub><b>Torrents and magnet links</b>: pick the files you want and which come first, skip the rest; find them by name, <code>*.srt</code> or a regular expression.</sub></td>
+    <td><img src="docs/images/add-url.webp" alt="The Add URL window"><br><sub><b>Add a download</b>: paste a link, or let DM by Shakil catch it from your browser.</sub></td>
+    <td><img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/screens/add-torrent-light.webp" alt="The Add torrent window, with the torrent's files to pick from"><br><sub><b>Torrents and magnet links</b>: pick the files you want and which come first, skip the rest; find them by name, <code>*.srt</code> or a regular expression.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/images/progress-torrent.webp" alt="A torrent's progress window"><br><sub><b>A torrent's progress</b>: its files, peers, trackers and pieces, in tabs.</sub></td>
-    <td><img src="docs/images/progress-video.webp" alt="A video's progress window"><br><sub><b>A video's progress</b>: speed and time left while yt-dlp brings it in.</sub></td>
+    <td><img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/screens/torrent-light.webp" alt="A torrent's progress window"><br><sub><b>A torrent's progress</b>: its files, peers, trackers and pieces, in tabs.</sub></td>
+    <td><img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/github/progress-video.jpeg" alt="A video's progress window"><br><sub><b>A video's progress</b>: speed and time left while yt-dlp brings it in.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/images/language-picker.webp" alt="The language picker, one flag for each of the 87 languages"><br><sub><b>87 languages</b>, chosen by flag on the first start.</sub></td>
-    <td><img src="docs/images/arabic-main.webp" alt="The main window in Arabic, mirrored to read right to left"><br><sub><b>Right to left</b> for Arabic, Hebrew, Persian, Urdu and Uyghur.</sub></td>
+    <td><img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/win/language-picker.webp" alt="The language picker, one flag for each of the 87 languages"><br><sub><b>87 languages</b>, chosen by flag on the first start.</sub></td>
+    <td><img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/screens/arabic-main.webp" alt="The main window in Arabic, mirrored to read right to left"><br><sub><b>Right to left</b> for Arabic, Hebrew, Persian, Urdu and Uyghur.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/images/scheduler.webp" alt="The Scheduler window with its queues"><br><sub><b>Download overnight</b>: queues that start and stop on their own.</sub></td>
-    <td><img src="docs/images/options-connection.webp" alt="The Options window, on its Connection page"><br><sub><b>Options</b> where you expect them, every control working.</sub></td>
+    <td><img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/screens/scheduler-light.webp" alt="The Scheduler window with its queues"><br><sub><b>Download overnight</b>: queues that start and stop on their own.</sub></td>
+    <td><img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/screens/options-light.webp" alt="The Options window, on its Connection page"><br><sub><b>Options</b> where you expect them, every control working.</sub></td>
   </tr>
 </table>
 
@@ -369,7 +342,7 @@ right-to-left window.
 **Many links, the way you work**
 
 - **Catches downloads from Firefox, Chrome, Edge, Brave, Opera, Vivaldi and Helium**, and gives
-  them back when MDM isn't running. **Pause on** a site, and **all the images on a page**, are in
+  them back when DM by Shakil isn't running. **Pause on** a site, and **all the images on a page**, are in
   the extension ([how](docs/browser-integration.md)).
 - **Link grabber**: sorts links into packages, lists magnet links next to web links, takes an FTP
   folder or an "Index of" page, a Hugging Face model or a GitHub release, and adds them **to the
@@ -385,21 +358,21 @@ right-to-left window.
 - **Mini mode**: a small window of the running downloads that stays on top
   ([how](docs/getting-started.md#mini-mode)).
 - **Downloads overnight** with queues and a scheduler that can wake the computer, then shut it
-  down or exit MDM if you like. Drag downloads onto a queue to move them
+  down or exit DM by Shakil if you like. Drag downloads onto a queue to move them
   ([how](docs/queues-and-scheduler.md)).
 - **Takes your setup along**: export settings (or copy them as text) and import them on another
   computer or phone, choosing what comes in ([how](docs/options.md#export-and-import-settings));
   **back up your download list** ([how](docs/download-list.md#backing-up-the-list)); **take an
-  unfinished download to another computer** as one `.mdmpart` file
+  unfinished download to another computer** as one `.DM by Shakilpart` file
   ([how](docs/download-list.md#moving-an-unfinished-download-to-another-computer)).
 - **Shows what it did for you**: **Statistics** of how much, how fast, from which sites and how
   reliably, kept on your computer only ([how](docs/download-list.md#statistics)).
 
 **On every device**
 
-- **On your phone**: MDM for Android has its own interface, its own browser with an ad blocker, and
-  sends videos and downloads to MDM ([docs](docs/android-browser.md)). Control MDM on your computer
-  from a phone's browser, or **Send to** another MDM on your network
+- **On your phone**: DM by Shakil for Android has its own interface, its own browser with an ad blocker, and
+  sends videos and downloads to DM by Shakil ([docs](docs/android-browser.md)). Control DM by Shakil on your computer
+  from a phone's browser, or **Send to** another DM by Shakil on your network
   ([how](docs/remote-control.md#send-downloads-to-a-phone-or-another-computer)).
 - **On a server**: run it without a window on a NAS (Docker, Unraid) ([how](docs/server.md)).
 - **Works from scripts and assistants**: IDM's command-line switches, a command-line tool, a local
@@ -413,7 +386,7 @@ right-to-left window.
 - **Day and dark mode, and themes**: Classic, Native, High contrast, Metro, Adwaita, Breeze, Luna,
   Aero, Aqua and Emerald, or your own in a text file ([how](docs/themes.md)). 87 languages, and a
   portable version for USB sticks.
-- **A graphics driver that draws MDM wrongly, or no graphics card**: **View → Draw with →
+- **A graphics driver that draws DM by Shakil wrongly, or no graphics card**: **View → Draw with →
   Software** ([how](docs/troubleshooting.md#the-window-freezes-or-draws-wrongly)).
 - **Works from the keyboard and with screen readers** (Narrator, NVDA)
   ([the keys](docs/keyboard-shortcuts.md)).
@@ -430,40 +403,40 @@ Step by step: [your first download](docs/guide-first-download.md) ·
 
 Both programs downloaded the same files from the same local test server
 ([labserver](crates/labserver)), with the network trouble each scenario names: seven runs each,
-both at their default settings. MDM finished first in **all seven scenarios**; every difference is
-statistically significant (Mann-Whitney p < 0.001), and MDM used less CPU in every one.
+both at their default settings. DM by Shakil finished first in **all seven scenarios**; every difference is
+statistically significant (Mann-Whitney p < 0.001), and DM by Shakil used less CPU in every one.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/bench-time-dark.svg">
-    <img src="docs/images/bench-time-light.svg" alt="Time to finish a download in seconds, Mister Download Manager versus IDM, in seven scenarios" width="880">
+    <source media="(prefers-color-scheme: dark)" srcset="https://shakilmahmud.vercel.app/dmbyshakil/assets/github/bench-time-dark.jpeg">
+    <img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/github/bench-time-light.jpeg" alt="Time to finish a download in seconds, Download Manager by Shakil versus IDM, in seven scenarios" width="880">
   </picture>
 </p>
 
-On a server that allows only two connections, MDM used 2 and still finished first; IDM opened 480.
+On a server that allows only two connections, DM by Shakil used 2 and still finished first; IDM opened 480.
 The full table, the machine and the raw data: [docs/bench/run5/REPORT.md](docs/bench/run5/REPORT.md).
 The harness is in [tools/bench](tools/bench), so anyone can run it again.
 
 ## Not a reverse-engineering project
 
-MDM is an independent, clean-room program. It is a new implementation of a familiar way of
+DM by Shakil is an independent, clean-room program. It is a new implementation of a familiar way of
 working, not a copy of anyone's software.
 
 - **No one else's code or assets.** It contains no code, binaries, artwork, icons, sounds or
   text from Internet Download Manager, nor code from any other download manager. The app icon
-  was made for MDM with ChatGPT (OpenAI's image generation); the other icons come from openly
+  was made for DM by Shakil with ChatGPT (OpenAI's image generation); the other icons come from openly
   licensed sets ([ATTRIBUTION.md](ATTRIBUTION.md)).
 - **Nothing taken apart.** No IDM file was ever disassembled, decompiled, debugged, patched or
   inspected below its user interface, and its licensing, trial and registration were never
   touched or bypassed.
-- **Learned as a user learns.** What MDM does was learned from IDM's public documentation and
+- **Learned as a user learns.** What DM by Shakil does was learned from IDM's public documentation and
   help pages, its public screenshots, and by using a licensed copy as a black box: downloading
-  test files from MDM's own test server ([labserver](crates/labserver)) and watching what reached
+  test files from DM by Shakil's own test server ([labserver](crates/labserver)) and watching what reached
   the network and the screen.
 - **Built on public standards.** The download engine follows the HTTP specifications (RFC 9110,
   RFC 9112) and was designed, tested and measured independently. Its speed comes from its own
   design, which the benchmark shows.
-- **Not affiliated.** MDM isn't affiliated with, endorsed by or connected to Tonec Inc.
+- **Not affiliated.** DM by Shakil isn't affiliated with, endorsed by or connected to Tonec Inc.
   "Internet Download Manager" and "IDM" are trademarks of their owner, named here only to
   describe the layout people already know and to compare the two programs.
 
@@ -476,7 +449,7 @@ Requires Rust stable 1.98 or later (the MSVC toolchain on Windows), and for the 
 browser-like connection (BoringSSL, built from source): CMake, LLVM's libclang and, on Windows,
 NASM (`winget install Kitware.CMake LLVM.LLVM NASM.NASM`; on Linux `cmake` and
 `libclang-dev`; on macOS Xcode's command line tools and `cmake`).
-`cargo build -p mdm-app --no-default-features` builds the app without it (a site that refuses MDM's
+`cargo build -p DM by Shakil-app --no-default-features` builds the app without it (a site that refuses DM by Shakil's
 own connection then stays refused).
 
 ```sh
@@ -510,48 +483,48 @@ pieces fit.
 
 | Crate | What it is |
 | --- | --- |
-| [`mdm-engine`](crates/engine) | The download engine: segmentation, connections, resume, limits |
-| [`mdm-app`](crates/app) | The desktop app (egui), and `--headless` for servers |
-| [`mdm-cli`](crates/cli) | Headless downloads from the command line |
-| [`mdm-mcp`](crates/mcp) | The MCP server, for AI assistants |
-| [`mdm-nmhost`](crates/nmhost) | The browser's native messaging host |
-| [`mdm-ipc`](crates/ipc) | Talking to a running app; shared capture rules; the extension's IDs |
-| [`mdm-remote`](crates/remote) | The remote control: the HTTPS server and page a paired phone uses, and Send to device (pairing with another MDM, discovery, file handover) |
-| [`mdm-aria2`](crates/aria2) | aria2's JSON-RPC over HTTP and WebSocket, so aria2's programs (AriaNg, add-ons, scripts) hand downloads to MDM |
-| [`mdm-crash`](crates/crash) | Crash and freeze reports: the monitor, minidumps, stacks |
-| [`mdm-debrid`](crates/debrid) | Debrid accounts through the services' official APIs |
-| [`mdm-extract`](crates/extract) | Archive extraction (zip, tar, gz, xz; 7z and RAR through 7-Zip; in place through HatchZip) |
-| [`mdm-geo`](crates/geo) | A server's country, from an IP table on this computer |
-| [`mdm-tools`](crates/tools) | yt-dlp and ffmpeg for video pages, gallery-dl for galleries |
-| [`mdm-torrent`](crates/torrent) | BitTorrent through librqbit |
-| [`mdm-labserver`](crates/labserver) | An HTTP test server with fault injection, for tests and benchmarks |
+| [`DM by Shakil-engine`](crates/engine) | The download engine: segmentation, connections, resume, limits |
+| [`DM by Shakil-app`](crates/app) | The desktop app (egui), and `--headless` for servers |
+| [`DM by Shakil-cli`](crates/cli) | Headless downloads from the command line |
+| [`DM by Shakil-mcp`](crates/mcp) | The MCP server, for AI assistants |
+| [`DM by Shakil-nmhost`](crates/nmhost) | The browser's native messaging host |
+| [`DM by Shakil-ipc`](crates/ipc) | Talking to a running app; shared capture rules; the extension's IDs |
+| [`DM by Shakil-remote`](crates/remote) | The remote control: the HTTPS server and page a paired phone uses, and Send to device (pairing with another DM by Shakil, discovery, file handover) |
+| [`DM by Shakil-aria2`](crates/aria2) | aria2's JSON-RPC over HTTP and WebSocket, so aria2's programs (AriaNg, add-ons, scripts) hand downloads to DM by Shakil |
+| [`DM by Shakil-crash`](crates/crash) | Crash and freeze reports: the monitor, minidumps, stacks |
+| [`DM by Shakil-debrid`](crates/debrid) | Debrid accounts through the services' official APIs |
+| [`DM by Shakil-extract`](crates/extract) | Archive extraction (zip, tar, gz, xz; 7z and RAR through 7-Zip; in place through HatchZip) |
+| [`DM by Shakil-geo`](crates/geo) | A server's country, from an IP table on this computer |
+| [`DM by Shakil-tools`](crates/tools) | yt-dlp and ffmpeg for video pages, gallery-dl for galleries |
+| [`DM by Shakil-torrent`](crates/torrent) | BitTorrent through librqbit |
+| [`DM by Shakil-labserver`](crates/labserver) | An HTTP test server with fault injection, for tests and benchmarks |
 
 | Tool | What it does |
 |---|---|
 | `tools\dev\check-cross.ps1` | Checks the code for Linux and macOS from Windows (with [Zig](https://ziglang.org) as the C compiler) |
-| `node tools/extension/e2e.mjs` | The browser extension in real Chrome, Brave, Edge and Firefox, headless: a link's download must reach MDM (or another MDM, a server); on Windows and Linux |
+| `node tools/extension/e2e.mjs` | The browser extension in real Chrome, Brave, Edge and Firefox, headless: a link's download must reach DM by Shakil (or another DM by Shakil, a server); on Windows and Linux |
 | `python tools/i18n/extract.py` | Lists every interface text in `i18n/en.tsv` (CI checks it matches the code) |
 | `python tools/i18n/translate.py` | Translates what the catalogs lack (checks every row in code) |
 | `python tools/installer/languages.py` | The installer's messages in every language |
 | `node tools/readme/build.mjs` | This page's pictures, comparison table and flags, from the benchmark data |
 | `tools\lab\docs-shots.ps1` | The screenshots, from a separate test instance (`/show <window>` opens each window), off the screen |
 | `python tools/shots/make.py` | The help pages' pictures, from one list (`tools/shots/shots.toml`): shot, cropped, annotated, lossless WebP; `make.py check` keeps them in step |
-| `tools/lab/wsl/` | A WSL2 machine that builds MDM for Linux in minutes and shoots its windows on a virtual screen ([README](tools/lab/wsl/README.md)) |
-| `tools\lab\progress-shots.ps1` | The progress window of a video (yt-dlp) and of a torrent, from a swarm on this computer (`cargo run -p mdm-torrent --example swarm`) |
+| `tools/lab/wsl/` | A WSL2 machine that builds DM by Shakil for Linux in minutes and shoots its windows on a virtual screen ([README](tools/lab/wsl/README.md)) |
+| `tools\lab\progress-shots.ps1` | The progress window of a video (yt-dlp) and of a torrent, from a swarm on this computer (`cargo run -p DM by Shakil-torrent --example swarm`) |
 | `python tools/website/build.py --serve` | misterdownloadmanager.com into `target/site` (help pages from `docs/`, news from the CHANGELOG, FAQ and legal pages from `website/content/`), served on http://127.0.0.1:8765; GitHub Pages publishes it (`pages.yml`) |
 | `website/ratings/`, `website/markdown/` | The website's two Cloudflare Workers: the visitors' star ratings ([README](website/ratings/README.md)), and Markdown for AI tools and agents ([README](website/markdown/README.md)). Every page of the site also has a Markdown version (`/download.md` beside `/download.html`), and the site publishes `llms.txt`, an API catalog and an MCP server card: [For AI tools and agents](https://misterdownloadmanager.com/agents.html) |
 | `python tools/readme/social.py` | The repository's social preview card (`docs/images/social-preview.png`) |
-| `MDM_FIT_AUDIT=<file>` | Lists every text that doesn't fit its window or runs over another, for checking a translation |
-| `MDM_OFFSCREEN=1` | Opens every window off the screen, without focus, tray icon or sound (screenshots and checks) |
-| `MDM_TEST_TRASH_DIR=<folder>` | Tests only: files sent to the bin (archives deleted after extracting, deleted downloads' finished files) go into this folder, never into the real Recycle Bin or Trash |
-| `MDM_TEST_7ZIP=<program>\|none` | Tests only: the 7-Zip program to use for 7z and RAR archives, or `none` to act as if 7-Zip weren't installed |
-| `MDM_TEST_HATCHZIP=<program>\|none` | Tests only: the HatchZip program to use (extraction in place), or `none` to act as if HatchZip weren't installed |
+| `DM by Shakil_FIT_AUDIT=<file>` | Lists every text that doesn't fit its window or runs over another, for checking a translation |
+| `DM by Shakil_OFFSCREEN=1` | Opens every window off the screen, without focus, tray icon or sound (screenshots and checks) |
+| `DM by Shakil_TEST_TRASH_DIR=<folder>` | Tests only: files sent to the bin (archives deleted after extracting, deleted downloads' finished files) go into this folder, never into the real Recycle Bin or Trash |
+| `DM by Shakil_TEST_7ZIP=<program>\|none` | Tests only: the 7-Zip program to use for 7z and RAR archives, or `none` to act as if 7-Zip weren't installed |
+| `DM by Shakil_TEST_HATCHZIP=<program>\|none` | Tests only: the HatchZip program to use (extraction in place), or `none` to act as if HatchZip weren't installed |
 
 </details>
 
 ## Status and helping out
 
-MDM is young: the engine, the main window and the browser integration are solid on Windows and
+DM by Shakil is young: the engine, the main window and the browser integration are solid on Windows and
 Linux, and some corners are still "good enough for now".
 
 - **Translations are machine-made, and you can fix them on
@@ -571,66 +544,9 @@ in the app fills in your version and system. Ideas are welcome in
 How the project is run, from reviews to releases, is in [GOVERNANCE.md](GOVERNANCE.md), and everyone
 who takes part follows the [Code of conduct](CODE_OF_CONDUCT.md).
 
-## Made possible by these amazing humans
-
-Everyone who sent a pull request, opened an issue or joined a conversation here: thank you. People
-with pull requests first, then issues, then comments; [the website](https://misterdownloadmanager.com/contributors.html)
-shows what each one did.
-
-<!-- contributors:start (python tools/contributors.py readme) -->
-<p>
-<a href="https://github.com/AzureKnigh7" title="AzureKnigh7"><img src="art/contributors/azureknigh7.png" width="48" height="48" alt="AzureKnigh7"></a>
-<a href="https://github.com/specailm5" title="specailm5"><img src="art/contributors/specailm5.png" width="48" height="48" alt="specailm5"></a>
-<a href="https://github.com/osunday" title="osunday"><img src="art/contributors/osunday.png" width="48" height="48" alt="osunday"></a>
-<a href="https://github.com/SwiftyPop" title="SwiftyPop"><img src="art/contributors/swiftypop.png" width="48" height="48" alt="SwiftyPop"></a>
-<a href="https://github.com/mfat" title="mfat"><img src="art/contributors/mfat.png" width="48" height="48" alt="mfat"></a>
-<a href="https://github.com/praveenkumar2K06" title="praveenkumar2K06"><img src="art/contributors/praveenkumar2k06.png" width="48" height="48" alt="praveenkumar2K06"></a>
-<a href="https://github.com/shreeramncity" title="shreeramncity"><img src="art/contributors/shreeramncity.png" width="48" height="48" alt="shreeramncity"></a>
-<a href="https://github.com/AwesomeIronman" title="AwesomeIronman"><img src="art/contributors/awesomeironman.png" width="48" height="48" alt="AwesomeIronman"></a>
-<a href="https://github.com/Maldo-0750" title="Maldo-0750"><img src="art/contributors/maldo-0750.png" width="48" height="48" alt="Maldo-0750"></a>
-<a href="https://github.com/Twig6943" title="Twig6943"><img src="art/contributors/twig6943.png" width="48" height="48" alt="Twig6943"></a>
-<a href="https://github.com/ADIxxDEV" title="ADIxxDEV"><img src="art/contributors/adixxdev.png" width="48" height="48" alt="ADIxxDEV"></a>
-<a href="https://github.com/crse" title="crse"><img src="art/contributors/crse.png" width="48" height="48" alt="crse"></a>
-<a href="https://github.com/dhrubo11" title="dhrubo11"><img src="art/contributors/dhrubo11.png" width="48" height="48" alt="dhrubo11"></a>
-<a href="https://github.com/Drigva" title="Drigva"><img src="art/contributors/drigva.png" width="48" height="48" alt="Drigva"></a>
-<a href="https://github.com/EnderDobra" title="EnderDobra"><img src="art/contributors/enderdobra.png" width="48" height="48" alt="EnderDobra"></a>
-<a href="https://github.com/farjanatech" title="farjanatech"><img src="art/contributors/farjanatech.png" width="48" height="48" alt="farjanatech"></a>
-<a href="https://github.com/gowzee" title="gowzee"><img src="art/contributors/gowzee.png" width="48" height="48" alt="gowzee"></a>
-<a href="https://github.com/husnainahmedrana" title="husnainahmedrana"><img src="art/contributors/husnainahmedrana.png" width="48" height="48" alt="husnainahmedrana"></a>
-<a href="https://github.com/justnxhom" title="justnxhom"><img src="art/contributors/justnxhom.png" width="48" height="48" alt="justnxhom"></a>
-<a href="https://github.com/mayankmohan1992" title="mayankmohan1992"><img src="art/contributors/mayankmohan1992.png" width="48" height="48" alt="mayankmohan1992"></a>
-<a href="https://github.com/Mpsp4321" title="Mpsp4321"><img src="art/contributors/mpsp4321.png" width="48" height="48" alt="Mpsp4321"></a>
-<a href="https://github.com/sadatdaniel" title="sadatdaniel"><img src="art/contributors/sadatdaniel.png" width="48" height="48" alt="sadatdaniel"></a>
-<a href="https://github.com/SHURmanizer" title="SHURmanizer"><img src="art/contributors/shurmanizer.png" width="48" height="48" alt="SHURmanizer"></a>
-<a href="https://github.com/Uyaii" title="Uyaii"><img src="art/contributors/uyaii.png" width="48" height="48" alt="Uyaii"></a>
-<a href="https://github.com/Volcanify" title="Volcanify"><img src="art/contributors/volcanify.png" width="48" height="48" alt="Volcanify"></a>
-<a href="https://github.com/Zekidt" title="Zekidt"><img src="art/contributors/zekidt.png" width="48" height="48" alt="Zekidt"></a>
-<a href="https://github.com/Stark-0505" title="Stark-0505"><img src="art/contributors/stark-0505.png" width="48" height="48" alt="Stark-0505"></a>
-<a href="https://github.com/dr-strange15" title="dr-strange15"><img src="art/contributors/dr-strange15.png" width="48" height="48" alt="dr-strange15"></a>
-</p>
-<!-- contributors:end -->
-
-## Star history
-
-If MDM saves you time, a star is the quickest way to say so, and it helps the next person find
-a free download manager. [Star it on GitHub](https://github.com/shakilmahmud-alt/downloadmanager/stargazers).
-
-<a href="https://star-history.com/#anefzaoui/misterdownloadmanager&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=anefzaoui/misterdownloadmanager&type=Date&theme=dark">
-    <img src="https://api.star-history.com/svg?repos=anefzaoui/misterdownloadmanager&type=Date" alt="Mister Download Manager's GitHub stars over time" width="600">
-  </picture>
-</a>
-
-## Support MDM
-
-MDM is free and always will be. If it saves you time, you can support its creator on
-[GitHub Sponsors](https://github.com/sponsors/anefzaoui). It's optional: nothing in the app
-changes or unlocks, and there is no paid edition.
-
 ## Licence and credits
 
-Copyright (c) 2026 Ahmed Nefzaoui. Mister Download Manager is free software under the
+Copyright (c) 2026 Shakil Mahmud. Download Manager by Shakil is free software under the
 [GNU General Public License, version 3](LICENSE) or (at your option) any later version.
 
 Built on [egui](https://github.com/emilk/egui) through
@@ -644,7 +560,3 @@ Built on [egui](https://github.com/emilk/egui) through
 [rough.js](https://roughjs.com/) (MIT) in [Patrick Hand](https://fonts.google.com/specimen/Patrick+Hand)
 (SIL OFL) and [Vega-Lite](https://vega.github.io/vega-lite/) (BSD-3). Bundled icons and artwork
 keep their own licences, listed in [ATTRIBUTION.md](ATTRIBUTION.md).
-
-
----
-Based on [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager) by Ahmed Nefzaoui and contributors, under the GNU GPL 3.0. Modified by Shakil Mahmud.
