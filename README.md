@@ -1,7 +1,7 @@
 # Mister Download Manager
 
 <p align="center">
-  <img src="docs/images/logo.png" alt="Mister Download Manager's logo" width="160">
+  <img src="https://shakilmahmud.vercel.app/dmbyshakil/assets/logo-64.png" alt="Download Manager by Shakil's logo">
 </p>
 
 <h3 align="center">Downloads faster than IDM. Free, forever.</h3>
