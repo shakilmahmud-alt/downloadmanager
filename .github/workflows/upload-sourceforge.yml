@@ -44,7 +44,7 @@ jobs:
           set -e
           [ -n "$SF_USER" ] && [ -n "$SF_SSH_KEY" ] || { echo "Add the secrets SF_USER and SF_SSH_KEY first."; exit 1; }
           mkdir -p ~/.ssh
-          printf '%s\n' "$SF_SSH_KEY" > ~/.ssh/sf_key
+          printf '%s\n' "$SF_SSH_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' | sed '/^$/d' > ~/.ssh/sf_key
           chmod 600 ~/.ssh/sf_key
           # Why a connection fails shows here (the key's fingerprint is public, the key itself is not printed).
           ssh-keygen -y -f ~/.ssh/sf_key > /dev/null || { echo "SF_SSH_KEY is not a valid private key (paste the whole file, with its BEGIN and END lines)."; exit 1; }
