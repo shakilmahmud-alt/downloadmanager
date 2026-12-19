@@ -46,9 +46,8 @@ jobs:
           mkdir -p ~/.ssh
           printf '%s\n' "$SF_SSH_KEY" > ~/.ssh/sf_key
           chmod 600 ~/.ssh/sf_key
-          ssh-keyscan -t rsa,ecdsa,ed25519 frs.sourceforge.net >> ~/.ssh/known_hosts
           # stage/ holds only this release's folder, so --delete removes the older ones.
-          rsync -rv --delete -e "ssh -i ~/.ssh/sf_key" stage/ \
+          rsync -rv --delete -e "ssh -i ~/.ssh/sf_key -o StrictHostKeyChecking=accept-new -o BatchMode=yes" stage/ \
             "$SF_USER@frs.sourceforge.net:/home/frs/project/$SF_PROJECT/"
       - name: Green Download buttons
         continue-on-error: true
